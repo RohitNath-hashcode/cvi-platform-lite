@@ -1,0 +1,37 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python & test caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Generated pipeline artifacts (reproduced via `python src/run_pipeline.py`)
+data/staging/
+data/processed/
+data/warehouse/
+outputs/
+
+# Unused blank LMS templates (only required source inputs are tracked in data/raw/)
+data/raw/*.docx
+data/raw/Sample Student Data Analysis Template.xlsx
+
+# Logs, temp & OS/IDE files
+*.log
+*.tmp
+*.db-journal
+*.db-wal
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+~$*.docx
+~$*.xlsx
